@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Entorno
+.env
+.env.*
+
+# IDE
+.vscode/
+
+# Datos locales
+data/*.csv
+data/*.json
+
+# Archivos temporales
+*.log
